@@ -1,5 +1,5 @@
 -- ============================================================
--- Sistema de Inventario + Ventas
+-- Sistema de Todo Compu
 -- Base de datos: inventario_ventas
 -- Requiere: MySQL 5.7+ / MariaDB 10.3+ con XAMPP
 -- Importar desde: phpMyAdmin > Importar > seleccionar este archivo

@@ -21,7 +21,7 @@ if (isset($_GET['accion']) && $_GET['accion'] === 'form_editar' && isset($_GET['
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Productos | Inventario</title>
+    <title>Productos | Todo Compu</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <style>
@@ -34,7 +34,7 @@ if (isset($_GET['accion']) && $_GET['accion'] === 'form_editar' && isset($_GET['
 <body>
 
 <nav class="navbar navbar-dark bg-dark px-4">
-    <a class="navbar-brand"><i class="fa fa-boxes-stacked me-2"></i>Inventario + Ventas</a>
+    <a class="navbar-brand"><i class="fa fa-boxes-stacked me-2"></i>Todo Compu</a>
     <div class="d-flex gap-3">
         <a href="index.php"     class="text-white text-decoration-none"><i class="fa fa-gauge me-1"></i>Dashboard</a>
         <a href="productos.php" class="text-warning text-decoration-none fw-bold"><i class="fa fa-box me-1"></i>Productos</a>

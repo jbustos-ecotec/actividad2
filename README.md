@@ -1,4 +1,4 @@
-# Sistema Web: Inventario + Ventas
+# Sistema Web: Todo Compu
 
 Sistema web desarrollado en PHP con arquitectura por capas (MVC simplificado) que permite gestionar productos y registrar ventas con descuento automático de stock.
 
@@ -47,6 +47,7 @@ inventario-ventas/
 │   └── ventas.php             # Registro de ventas
 ├── database/
 │   └── inventario.sql         # Schema y datos de prueba
+├── screenshots/               # Capturas del sistema
 └── README.md
 ```
 
@@ -107,15 +108,21 @@ http://localhost/inventario-ventas/public/
 
 ## Capturas del sistema
 
-**Dashboard — métricas principales**
+### Dashboard — Panel de Control
+![Dashboard](screenshots/01-dashboard.png)
+> Métricas en tiempo real: total de productos, valor del inventario, ventas del día e ingresos. Muestra alerta de stock bajo y últimas ventas.
 
-| Total Productos | Valor Inventario | Ventas Hoy | Ingresos Hoy |
-|----------------|-----------------|------------|--------------|
-| 5              | $5,497.50       | 3          | $299.98      |
+### Gestión de Productos — Listado
+![Lista de productos](screenshots/02-productos-lista.png)
+> Tabla de productos con precio, stock (badge rojo cuando es ≤ 5), y botones de editar/eliminar. Mensaje de confirmación tras operación exitosa.
 
-**Módulo de Productos** — tabla con acciones crear, editar y eliminar. Stock bajo resaltado en rojo.
+### Gestión de Productos — Formulario Nuevo Producto
+![Modal nuevo producto](screenshots/03-productos-modal.png)
+> Modal con validaciones: nombre obligatorio, precio mayor a 0, stock mayor o igual a 0.
 
-**Módulo de Ventas** — formulario con selector de producto, validación de stock disponible y cálculo de total en tiempo real. Historial de ventas con fecha.
+### Módulo de Ventas
+![Ventas](screenshots/04-ventas.png)
+> Formulario de nueva venta con selector de producto, validación de stock disponible en tiempo real y cálculo automático del total. Historial de ventas con fecha.
 
 ---
 
@@ -157,5 +164,7 @@ Productos cargados con el script SQL:
 
 ## Autor
 
-Actividad Integradora — Programación Web  
-Año: 2026
+**Joffre Bustos Murillo**  
+Carrera: Sistemas Inteligentes  
+Universidad Ecotec — Guayaquil, Ecuador  
+Actividad Integradora — Programación Web | 2026
